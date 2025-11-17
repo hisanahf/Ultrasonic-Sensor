@@ -6,8 +6,8 @@ from HCSR04 import HCSR04
 from umqtt.simple import MQTTClient
 
 # WiFi Settings
-SSID = "#POLSRI"
-PASSWORD = "polsri2004-08-08"
+SSID = "..."
+PASSWORD = "..."
 
 # MQTT Settings
 MQTT_BROKER = "mqtt_broker_ip"
@@ -65,5 +65,6 @@ while True:
 
     # Publish data to MQTT broker
     mqtt_client.publish(MQTT_TOPIC, f"Distance: {distance} m, Gain: {gain} dB")
+
 
     time.sleep(5)  # Delay for 5 seconds before next reading
